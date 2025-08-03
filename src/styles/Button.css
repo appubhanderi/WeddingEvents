@@ -1,0 +1,13 @@
+.custom-btn {
+    background-color: #d66371 !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    border-radius: 0px !important;
+    text-transform: uppercase !important;
+}
+
+.custom-btn:hover {
+    background-color: #d04b5b !important;
+    color: #ffffff !important;
+}

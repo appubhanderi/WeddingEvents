@@ -1,0 +1,99 @@
+.couple_area {
+    position: relative;
+    overflow: hidden;
+}
+
+.couple_item {
+    margin-bottom: 80px;
+}
+
+.couple_Bride {
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 6.1px 3.9px rgba(28, 31, 86, .06);
+    overflow: hidden;
+    padding: 20px;
+}
+
+.couple_text h3 {
+    font-family: "Damion", cursive;
+    margin-bottom: 15px;
+}
+
+.couple_text p {
+    font-size: 16px;
+    color: #525252;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.couple_socialIcon a {
+    border: 1px solid #d66371;
+    border-radius: 50%;
+    color: #d66371;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.couple_socialIcon a:hover {
+    background: #d66371;
+    color: #fff;
+}
+
+.couple_img {
+    position: relative;
+}
+
+.couple_shapeLeft {
+    position: absolute;
+    right: 105px;
+    top: 112%;
+    transform: translateY(-50%);
+    width: 250px;
+    z-index: -1;
+}
+
+.couple_shapeRight {
+    position: absolute;
+    left: 106px;
+    top: -11%;
+    transform: translateY(-50%);
+    width: 250px;
+    z-index: -1;
+}
+
+/* Hide shape for small devices */
+@media(max-width: 768px) {
+
+    .couple_shapeLeft,
+    .couple_shapeRight {
+        display: none;
+    }
+
+    .couple_text p {
+        text-align: justify !important;
+        padding: 10px;
+    }
+
+    .couple_socialIcon {
+        justify-content: center;
+    }
+}
+
+/* Tablet View */
+@media(min-width: 769px) and (max-width: 991px) {
+    .couple_shapeLeft {
+        right: -30px;
+        top: 116%;
+    }
+
+    .couple_shapeRight {
+        left: -30px;
+        top: -25%;
+    }
+}

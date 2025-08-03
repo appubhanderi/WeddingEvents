@@ -1,0 +1,108 @@
+.Events {
+    position: relative;
+    background-image: url(../images/EventsBackgroumd.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    z-index: 1;
+}
+
+.Events::before {
+    background: rgba(197, 144, 151, .8);
+    content: "";
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: -1;
+}
+
+.Events_title_icon {
+    position: relative;
+    display: inline-block;
+    font-size: 2rem;
+    padding: 0 90px;
+}
+
+.Events_title_icon::before,
+.Events_title_icon::after {
+    content: "";
+    position: absolute;
+    top: 65%;
+    width: 100px;
+    height: 1px;
+    background: #ffff;
+    transform: translateY(-50%);
+}
+
+.Events_title_icon::before {
+    left: -22px;
+}
+
+.Events_title_icon::after {
+    right: -22px;
+}
+
+.Events h2 {
+    font-family: "Damion", cursive;
+    color: #ffff;
+    font-weight: 400;
+}
+
+.Events_item {
+    background: #fff;
+    box-shadow: 0 0 6.1px 3.9px rgba(28, 31, 86, .06);
+
+}
+
+.Events_item h3 {
+    font-family: "Damion", cursive;
+    color: black;
+}
+
+.event-item ul li {
+    color: #525252;
+    margin-bottom: 0.5rem;
+}
+
+.Events_title svg {
+    color: #ff5e6e;
+}
+
+.Events_slider {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.Events_sliderBox {
+    align-items: center;
+    border: 1px solid #ebebeb;
+    display: flex !important;
+    justify-content: center !important;
+    margin-right: -1px;
+    min-height: 120px;
+    text-align: center;
+}
+
+.slider-img {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.slick-dots li button:before {
+    color: #ff5e6e !important;
+}
+
+.slick-slide {
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
+    .event-item {
+        padding: 30px 20px;
+    }
+
+}

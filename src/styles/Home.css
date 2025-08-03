@@ -1,0 +1,87 @@
+.Bridal_name {
+    font-family: "Damion", cursive;
+}
+
+.Bridal_name span {
+    color: #d04b5b;
+}
+
+.time_box {
+    background-size: cover;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.time_box1 {
+    background-image: url(../images/bg-1.jpg);
+}
+
+.time_box2 {
+    background-image: url(../images/bg-2.jpg);
+}
+
+.time_box3 {
+    background-image: url(../images/bg-3.jpg);
+}
+
+.time_box4 {
+    background-image: url(../images/bg-4.jpg);
+}
+
+.count {
+    font-size: 30px;
+   
+}
+
+.countdown_timer {
+    display: flex !important;
+}
+
+.HomeVideo {
+    background-image: url(../images/photoshoot\ \(10\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 400px;
+    position: relative;
+}
+
+.HomeVideoPlayButton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    color: #d04b5b;
+    /* Icon Color */
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    /* Icon Size */
+    text-decoration: none;
+    transition: 0.3s;
+    padding-left: 6px;
+}
+
+.HomeVideoPlayButton:hover {
+    background-color: #f1f1f1;
+    color: #000;
+}
+
+@media(min-width: 769px) and (max-width: 1200px) {
+
+    .time_box1,
+    .time_box2,
+    .time_box3,
+    .time_box4 {
+        width: 90px;
+        height: 90px;
+    }
+}

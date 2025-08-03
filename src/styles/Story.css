@@ -1,0 +1,164 @@
+.story_title {
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.story_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+
+.story_icon h2 {
+    font-family: "Damion", cursive;
+    color: #333;
+    position: relative;
+    margin: 0;
+}
+
+.story_border_line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff5e6e;
+    font-size: 24px;
+    position: relative;
+}
+
+.story_left_border::before,
+.story_right_border::after {
+    content: "";
+    width: 50px;
+    height: 2px;
+    background: #ff5e6e;
+    display: block;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.story_left_border::before {
+    right: 100%;
+    margin-right: 10px;
+}
+
+.story_right_border::after {
+    left: 100%;
+    margin-left: 10px;
+}
+
+/* Flip the dove horizontally to face the left */
+.flip-horizontal {
+    transform: scaleX(-1);
+}
+
+.StoryImg img {
+    margin-left: 50px;
+}
+
+.Our_First_Date {
+    margin-left: auto;
+    margin-right: -50px;
+}
+
+.story-text {
+    background: #fff;
+    border: 10px solid #dfcacc;
+    max-width: 510px;
+    padding: 50px;
+    position: relative;
+    z-index: 11;
+}
+
+.line-shape {
+    position: relative;
+    height: 1px;
+    background-color: #ff5e6e;
+    width: 35%;
+    margin: 20px 0;
+}
+
+.line-shape::after {
+    content: '';
+    position: absolute;
+    bottom: 310%;
+    left: 6%;
+    width: 100px;
+    height: 2px;
+    background-color: #ff5e6e;
+}
+
+.outer-ball {
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ff5e6e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+
+.inner-ball {
+    width: 10px;
+    height: 10px;
+    background-color: #ff5e6e;
+    border-radius: 50%;
+}
+
+.story-text p {
+    color: #525252;
+    line-height: 1.8em;
+}
+
+@media (max-width: 991px) {
+    .StoryImg img {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .Our_First_Date {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .story-text {
+        padding: 30px;
+        max-width: 90%;
+        margin: 0 auto;
+    }
+
+    .line-shape {
+        width: 28%;
+    }
+}
+
+@media (max-width: 768px) {
+    .line-shape {
+        width: 45%;
+    }
+
+    .line-shape::after {
+        bottom: 310%;
+        left: 5%;
+        width: 100px;
+    }
+}
+@media (max-width: 468px) {
+    .line-shape {
+        width: 60%;
+    }
+
+    .line-shape::after {
+        bottom: 310%;
+        left: 6%;
+        width: 100px;
+    }
+}
